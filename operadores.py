@@ -13,4 +13,17 @@ print("resta",X - y)
 print("multiplicacion",X * y)
 
 #division
-print("division",X / y)
+print("division",y / X)
+
+#modulo o resto de la division
+print("modulo o resto de la division",y % X)
+
+# potencia 
+print("potencia",y ** X)
+
+#divicion entera
+print("division entera",X // y)
+
+par = 8
+print("par",par % 2 == 0)
+
