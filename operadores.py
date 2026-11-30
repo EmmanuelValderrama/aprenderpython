@@ -27,3 +27,11 @@ print("division entera",X // y)
 par = 8
 print("par",par % 2 == 0)
 
+#precedencia de operadores
+
+# parentesis
+#exponentes
+#multiplicacion y division
+#suma y resta
+#comparaciones de identidad y pertenencia
+#operadores logicos
