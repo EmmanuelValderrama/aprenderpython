@@ -12,3 +12,4 @@ print(x)
 #es lo mismo 
 y -= 3
 print(y)
+# y asi con todos los operadores 
