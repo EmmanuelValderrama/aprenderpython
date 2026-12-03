@@ -1,79 +1,59 @@
-x = 5
+"""Ejemplos de operadores de asignación compuesta y operador walrus.
 
-x = x + 3  
-print(x)  
-#es lo mismo 
+Los operadores compuestos modifican una variable usando su valor actual.
+Por ejemplo, `x += 3` equivale a `x = x + 3`.
+
+Ejecutar:
+    python operadoresDeAsignacion.py
+"""
+
+x = 5
+x = x + 3
+print(x)
+
 y = 5
-y += 3
+ y += 3
 print(y)
 
-
-x = x - 3  
-print(x)  
-#es lo mismo 
+# Resta y asignación.
+x = x - 3
+print(x)
 y -= 3
 print(y)
-# y asi con todos los operadores
 
-
-# multiplicacion
+# Multiplicación y asignación.
 x = x * 3
 print(x)
-#es lo mismo
 y *= 3
 print(y)
 
-
-# division entera
+# División entera y asignación.
 x = x // 2
 print(x)
-#es lo mismo
 y //= 2
 print(y)
 
-
-# modulo o resto
+# Resto y asignación.
 x = x % 4
 print(x)
-#es lo mismo
 y %= 4
 print(y)
 
-
-# potencia
+# Potencia y asignación.
 x = x ** 2
 print(x)
-#es lo mismo
 y **= 2
 print(y)
 
-
-# division
+# División y asignación.
 x = x / 3
 print(x)
-#es lo mismo
 y /= 3
 print(y)
 
-
-# division entera
-x = x // 3
-print(x)
-#es lo mismo
-y //= 3
-print(y)    
-
-
-#walrus operator (asigna y usa el valor en la misma expresion)
-x = 10
-print(x)
-#es lo mismo
+# El operador walrus `:=` asigna un valor dentro de una expresión.
 print(y := 10)
 
-    #ejemplo en una condicion
-x = x + 5
-if x > 10:
-    print(x)
-#es lo mismo
+# Puede ser útil en una condición, aunque no es obligatorio:
 if (y := y + 5) > 10:
     print(y)

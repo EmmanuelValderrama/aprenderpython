@@ -1,21 +1,31 @@
-#indice     0123456789... los espacios tambien cuentan
+"""Manipulación de cadenas: índices, slicing, reemplazo y división.
+
+Los índices comienzan en cero y los límites de un segmento no incluyen
+el índice final. Los espacios también forman parte del texto.
+
+Ejecutar:
+    python SlicingreplaceysplitparamanipularstringsenPython.py
+"""
+
 practica = "Esto es un texto"
 
-print(practica[0]) 
-print(practica[0:4])
-print(practica[:7]) # aqui es desde el pricio hasta el indice 7 sin incluirlo
-print(practica[5:]) # aqui es desde el indice 5 hasta el final incluyendo el 5
+print(practica[0])       # Primer carácter: E
+print(practica[0:4])     # Segmento desde el índice 0 hasta antes del 4
+print(practica[:7])      # Desde el inicio hasta antes del índice 7
+print(practica[5:])      # Desde el índice 5 hasta el final
 
 curso = "este curso de de java"
 print(curso)
-print(curso.replace("java", "python")) # reemplaza java por python
+
+# replace() crea una cadena nueva; no modifica directamente `curso`.
+print(curso.replace("java", "python"))
 print(curso)
 
-textodiv = curso.split(" ") # separa el texto en palabras y lo guarda en una lista
+# split() divide el texto por el separador y devuelve una lista.
+textodiv = curso.split(" ")
 print(textodiv)
 
-#normalizacion
-
+# Normalización de texto: lower() permite buscar sin distinguir mayúsculas.
 texto2 = "EstE TEXTO eS un TeXto "
-print("texto" in texto2 )
-print("texto" in texto2.lower()) # normaliza el texto a minusculas y luego busca la palabra
+print("texto" in texto2)
+print("texto" in texto2.lower())

@@ -1,3 +1,12 @@
+"""Ejemplo de la sentencia match/case, disponible desde Python 3.10.
+
+Permite comparar un valor con varios patrones posibles. El caso `_` actúa
+como alternativa predeterminada.
+
+Ejecutar:
+    python match.py
+"""
+
 dia = 4
 
 match dia:

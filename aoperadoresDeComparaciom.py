@@ -1,14 +1,20 @@
+"""Ejemplos de operadores de comparación y operadores lógicos.
+
+Ejecutar:
+    python aoperadoresDeComparaciom.py
+"""
+
 x = 5
 y = 3
 z = 5
 
-#print("igual",x == y) 
-#print("distinto",x != y)
-#print("mayor",x > y)
-#print("menor",x < y)
-#print("mayor o igual",x >= y)
-#print("menor o igual",x <= y)
-
-        #operadores logicos
+# Operadores disponibles:
+# == igualdad
+# != desigualdad
+# >  mayor que
+# <  menor que
+# >= mayor o igual que
+# <= menor o igual que
 
 print(x > y and x > z)
+# Resultado: False, porque x > z no se cumple (ambos son iguales a 5).

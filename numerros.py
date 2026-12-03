@@ -1,3 +1,12 @@
+"""Ejemplos de tipos numéricos y conversiones.
+
+Python incluye números enteros, de punto flotante y complejos. También
+muestra cómo obtener tipos y generar números aleatorios.
+
+Ejecutar:
+    python numerros.py
+"""
+
 x = 1
 y = 2.5
 z = 1j
@@ -8,16 +17,15 @@ print(type(z))
 
 positivo = 2
 negatqivo = -2
-
 print(type(positivo))
 print(type(negatqivo))
 
-#para cambiar tipo de dato se hace con la funcion type()
-
-xf =  float(x)
+# float() convierte un número entero a punto flotante.
+xf = float(x)
 print(type(xf))
 print(xf)
 
+# int() convierte un número compatible a entero.
 ye = int(y)
 print(type(ye))
 print(ye)
@@ -29,18 +37,10 @@ complejor = 1j
 entero_complejo = complex(entero)
 flotante_complejo = complex(flotante)
 
-#complejo_entero = #esto no es posible, ya que no se puede convertir un número complejo a un número entero directamente
+# La conversión desde un número complejo a entero no está disponible
+automáticamente porque implicaría perder información.
 
 import random
 
-print(random.randrange(1, 10)) #genera un número aleatorio entre 1 y 9 no incluye el 10
-
-
-
-
-
-
-
-
-
-
+# randrange(a, b) incluye a y excluye b.
+print(random.randrange(1, 10))

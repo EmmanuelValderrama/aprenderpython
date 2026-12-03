@@ -1,37 +1,35 @@
-# operadores aritmeticos
+"""Ejemplos de operaciones aritméticas y precedencia de operadores.
 
-X = 5 
+Ejecutar:
+    python operadores.py
+"""
+
+X = 5
 y = 10
 
-#suma
-print("suma",X + y)
+# Operadores aritméticos básicos.
+print("suma", X + y)
+print("resta", X - y)
+print("multiplicacion", X * y)
+print("division", y / X)
 
-#resta
-print("resta",X - y)
+# `%` devuelve el resto de una división.
+print("modulo o resto de la division", y % X)
 
-#multiplicacion
-print("multiplicacion",X * y)
+# `**` eleva el primer valor a la potencia indicada.
+print("potencia", y ** X)
 
-#division
-print("division",y / X)
+# `//` realiza una división entera y descarta la parte decimal.
+print("division entera", X // y)
 
-#modulo o resto de la division
-print("modulo o resto de la division",y % X)
-
-# potencia 
-print("potencia",y ** X)
-
-#divicion entera
-print("division entera",X // y)
-
+# Esta expresión es verdadera si el resto de dividir por dos es cero.
 par = 8
-print("par",par % 2 == 0)
+print("par", par % 2 == 0)
 
-#precedencia de operadores
-
-# parentesis
-#exponentes
-#multiplicacion y division
-#suma y resta
-#comparaciones de identidad y pertenencia
-#operadores logicos
+# Precedencia general, de mayor a menor:
+# 1. Paréntesis
+# 2. Exponentes
+# 3. Multiplicación y división
+# 4. Suma y resta
+# 5. Comparaciones de identidad y pertenencia
+# 6. Operadores lógicos
