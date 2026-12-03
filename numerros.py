@@ -38,7 +38,7 @@ entero_complejo = complex(entero)
 flotante_complejo = complex(flotante)
 
 # La conversión desde un número complejo a entero no está disponible
-automáticamente porque implicaría perder información.
+# automáticamente porque implicaría perder información.
 
 import random
 

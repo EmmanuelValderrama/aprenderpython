@@ -18,7 +18,7 @@ if x > y:
 elif x == y:
     print("x es igual a y")
 
-elif x and y == 67:
+elif x == 67 and y == 67:
     print("estoy loco")
 
 # else se ejecuta si ninguna condición anterior fue verdadera.
