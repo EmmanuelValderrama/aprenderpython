@@ -1,14 +1,25 @@
-"""Ejemplo de un ciclo while que se detiene al llegar al valor 5."""
+"""Compara dos ciclos while y muestra cómo cambia la posición de break."""
 
-# El contador empieza en 1 y el ciclo se repite mientras no supere 10.
+# Ejemplo original: imprime el valor antes de comprobar si debe terminar.
 i = 1
 
 while i <= 10:
     print(i)
 
-    # break termina el ciclo inmediatamente cuando i vale 5.
+    # Como la comprobación ocurre después de print, también se imprime el 5.
     if i == 5:
         break
 
-    # Aumenta el contador para avanzar en la siguiente repetición.
+    i += 1
+
+
+# Ejemplo agregado: reinicia el contador para comparar el orden de las instrucciones.
+i = 1
+
+while i <= 10:
+    # Ahora se comprueba primero; al llegar a 5, el ciclo termina sin imprimirlo.
+    if i == 5:
+        break
+
+    print(i)
     i += 1
