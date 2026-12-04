@@ -1,8 +1,11 @@
 """Ejemplos básicos de sintaxis y variables en Python.
 
-Este archivo muestra que una variable puede almacenar texto y que su valor
-puede modificarse. También demuestra que los nombres distinguen mayúsculas
-de minúsculas.
+Una variable es un nombre que apunta a un valor. En Python no se declara
+el tipo: el tipo lo determina el valor asignado. Un mismo nombre puede
+reutilizarse y pasar a apuntar a otro valor de otro tipo.
+
+Los nombres distinguen mayúsculas de minúsculas: `nombre`, `Nombre` y
+`NOMBRE` son tres variables diferentes.
 
 Ejecutar:
     python sintaxis.py
@@ -12,15 +15,14 @@ Salida esperada:
     aca estoy escribiendo otra cosa
 """
 
-# Una variable guarda un valor que se puede consultar posteriormente.
+# Asignación: el nombre `x` pasa a referirse a la cadena indicada.
 x = "esta es una variable"
 print(x)
 
-# Python permite reutilizar el nombre y reemplazar el valor anterior.
+# Reasignación: se descarta el valor anterior y `x` apunta a uno nuevo.
 x = "aca estoy escribiendo otra cosa"
 print(x)
 
-# Ejemplo de sensibilidad a mayúsculas:
-# Las variables `nombre`, `Nombre` y `NOMBRE` serían nombres diferentes.
-# Una variable escrita con mayúsculas no reemplaza automáticamente una
-# variable escrita con minúsculas.
+# Sensibilidad a mayúsculas:
+# `nombre`, `Nombre` y `NOMBRE` serían variables distintas. Escribir una
+# en mayúsculas no modifica ni reemplaza a la que está en minúsculas.
