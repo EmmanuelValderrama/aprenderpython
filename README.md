@@ -21,7 +21,7 @@ python sintaxis.py
 También puede ejecutar cada archivo de forma individual:
 
 ```bash
-python NONE.PY
+python none.py
 python sintaxis.py
 python texto.py
 python SlicingreplaceysplitparamanipularstringsenPython.py
@@ -41,7 +41,7 @@ python while.py
 
 | Archivo | Tema |
 |---|---|
-| `NONE.PY` | Valor especial `None` y ausencia de valor |
+| `none.py` | Valor especial `None` y ausencia de valor |
 | `sintaxis.py` | Variables, asignación y sensibilidad a mayúsculas |
 | `texto.py` | Búsqueda, longitud, mayúsculas y eliminación de espacios |
 | `SlicingreplaceysplitparamanipularstringsenPython.py` | Slicing, `replace`, `split` y normalización |
@@ -58,7 +58,7 @@ python while.py
 
 ## Ruta de aprendizaje sugerida
 
-1. `sintaxis.py` y `NONE.PY`
+1. `sintaxis.py` y `none.py`
 2. `texto.py` y `numerros.py`
 3. `listas.py` y `asignacionesMultiples.py`
 4. `operadores.py` y `operadoresDeAsignacion.py`
@@ -69,7 +69,7 @@ python while.py
 
 - Cada archivo es independiente y puede ejecutarse directamente.
 - Los valores se muestran mediante `print()`.
-- Los nombres de archivo conservan el contenido histórico del proyecto.
+- Los nombres de archivo se mantienen estables para no romper comandos ni enlaces existentes.
 - Los comentarios explican el concepto representado por cada sección.
 
 ## Licencia
