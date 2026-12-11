@@ -3,3 +3,7 @@
 palabra = "python"
 for letra in palabra:
     print(letra)
+
+    listaFrutas = ["manzana", "naranja", "kiwi"]
+    for fruta in listaFrutas:
+        print(fruta)
