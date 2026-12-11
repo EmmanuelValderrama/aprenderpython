@@ -40,3 +40,31 @@ print(vehiculos)
 #insert() Inserta un elemento en la posición que le indiquemos.
 vehiculos.insert(1,"bicicleta")
 print(vehiculos)
+
+# remove() Elimina el primer elemento de la lista que coincida con el valor que le indiquemos.
+vehiculos.remove("moto")
+print(vehiculos)
+
+# pop() Elimina el elemento de la posición que le indiquemos y lo devuelve.
+vehiculos.pop(1)
+print(vehiculos)
+
+#sort() Ordena los elementos de la lista de menor a mayor. en este caso alfabeticamente.
+vehiculos.sort()
+print(vehiculos)
+
+#reverse() Invierte el orden de los elementos de la lista.
+vehiculos.reverse()
+print(vehiculos)
+
+#unir listas
+coleccion1 = [1,2,3]
+coleccion2 = [4,5,6]
+
+
+coleccion3 = coleccion1 + coleccion2
+print(coleccion3)
+
+
+coleccion1.extend(coleccion2)
+print(coleccion1)

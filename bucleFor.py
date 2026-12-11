@@ -9,6 +9,10 @@ for letra in palabra:
 listaFrutas = ["manzana", "naranja", "kiwi"]
 adjetivos = ["rica", "saludable"]
 
+# Para unir listas, usa + para crear una lista nueva; extend() agrega los
+# elementos de la segunda lista a la primera: todas_las_frutas = listaFrutas + adjetivos
+# También: listaFrutas.extend(adjetivos)
+
 # El ciclo externo toma un adjetivo por turno.
 for adjetivo in adjetivos:
     # Para cada adjetivo, el ciclo interno recorre todas las frutas.
@@ -58,3 +62,10 @@ for i in range(0, 10, 2):
 
 for i in range(10):
     pass
+
+
+# Ejemplo ejecutable: unir dos listas con + crea una lista nueva.
+lista1 = ["manzana", "naranja"]
+lista2 = ["kiwi", "pera"]
+listaUnida = lista1 + lista2
+print("Listas unidas:", listaUnida)
