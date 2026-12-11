@@ -1,3 +1,5 @@
+"""Ejemplifica len(), búsquedas con in/not in, cambios de mayúsculas y strip()."""
+
 palabra = "murcielago"
 print(len(palabra))
 

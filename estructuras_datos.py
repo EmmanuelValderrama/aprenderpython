@@ -1,3 +1,5 @@
+"""Crea e imprime ejemplos de lista, tupla, diccionario y conjunto."""
+
 lista = [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
 
 tupla = ("a", "b", "c")

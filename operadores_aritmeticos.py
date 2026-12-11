@@ -1,3 +1,5 @@
+"""Muestra operaciones aritméticas y una comprobación de número par con el operador módulo."""
+
 X = 5
 y = 10
 

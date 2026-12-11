@@ -1,3 +1,5 @@
+"""Compara asignaciones compuestas con operaciones explícitas y muestra el operador walrus (:=)."""
+
 x = 5
 x = x + 3
 print(x)

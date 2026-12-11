@@ -1,3 +1,5 @@
+"""Muestra la selección de una rama mediante if, elif y else."""
+
 x = 5
 y = 5
 z = 1

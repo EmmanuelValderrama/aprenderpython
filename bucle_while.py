@@ -1,3 +1,5 @@
+"""Compara dos ciclos while que terminan con break al llegar a 5; cambia si el 5 se imprime."""
+
 i = 1
 while i <= 10:
     print(i)

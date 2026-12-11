@@ -1,3 +1,5 @@
+"""Compara el valor de dia con patrones usando match/case (Python 3.10 o superior)."""
+
 dia = 4
 
 match dia:

@@ -1,3 +1,5 @@
+"""Comprueba tipos con isinstance() y compara esa función con type() is."""
+
 x = 123
 print(isinstance(x, int))
 

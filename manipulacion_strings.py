@@ -1,3 +1,5 @@
+"""Muestra índices y slicing, reemplazo con replace(), división con split() y búsqueda sin distinguir mayúsculas."""
+
 practica = "Esto es un texto"
 
 print(practica[0])
