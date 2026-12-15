@@ -1,0 +1,1 @@
+tecnologias = ("Python", "Javascrip", "go")
