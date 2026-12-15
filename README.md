@@ -1,44 +1,97 @@
 # Aprender Python
 
-Ejemplos independientes para practicar conceptos básicos de Python. No requieren dependencias externas.
+Repositorio de ejemplos independientes para practicar los fundamentos de Python, organizados por tema en orden de aprendizaje. Cada archivo muestra un concepto con código ejecutable y salida por consola, sin dependencias externas.
 
-## Estructura
+## Requisitos
 
-Los archivos están organizados en subcarpetas por tema, en orden de aprendizaje:
+- **Python 3.10 o superior** (necesario para `match` en `control_flujo_match.py`). Esta carpeta se probó con Python 3.13.5.
+- Sin paquetes de terceros: solo se usa la biblioteca estándar (p. ej. `random`).
 
-```
-.
-├── 01_fundamentos/            # Sintaxis, variables, asignaciones y None
-│   ├── sintaxis_basica.py
-│   ├── asignaciones_multiples.py
-│   └── valor_none.py
-├── 02_tipos_de_datos/         # Números, aleatorios y booleanos
-│   ├── numeros_y_aleatorios.py
-│   └── booleanos.py
-├── 03_operadores/             # Aritméticos, de asignación y de comparación
-│   ├── operadores_aritmeticos.py
-│   ├── operadores_asignacion.py
-│   └── operadores_comparacion.py
-├── 04_cadenas_de_texto/       # Cadenas y manipulación de strings
-│   ├── cadenas_texto.py
-│   └── manipulacion_strings.py
-├── 05_estructuras_de_datos/   # Listas, tuplas y estructuras en general
-│   ├── estructuras_datos.py
-│   ├── listas.py
-│   └── tuplas.py
-└── 06_control_de_flujo/       # if, match, for y while
-    ├── control_flujo_if.py
-    ├── control_flujo_match.py
-    ├── bucleFor.py
-    └── bucle_while.py
+Comprueba tu versión con:
+
+```bash
+python3 --version
 ```
 
-## Ejecución
+## Cómo ejecutar
 
-Desde la carpeta del proyecto, ejecuta un archivo con su ruta por tema:
+Desde la carpeta del proyecto, ejecuta cualquier archivo indicando su ruta por tema:
 
 ```bash
 python3 01_fundamentos/sintaxis_basica.py
+python3 06_control_de_flujo/bucleFor.py
 ```
 
-Cada archivo puede ejecutarse por separado. `06_control_de_flujo/control_flujo_match.py` requiere Python 3.10 o superior.
+Los archivos son independientes: puedes ejecutar uno solo, en cualquier orden. Para el ejemplo de módulos, ejecuta `main.py`, que importa las funciones definidas en `operaciones.py`:
+
+```bash
+python3 07_modularisacion_de_codigo/modulos/main.py
+```
+
+## Estructura del proyecto
+
+```
+.
+├── 01_fundamentos/
+│   ├── sintaxis_basica.py
+│   ├── asignaciones_multiples.py
+│   └── valor_none.py
+├── 02_tipos_de_datos/
+│   ├── numeros_y_aleatorios.py
+│   └── booleanos.py
+├── 03_operadores/
+│   ├── operadores_aritmeticos.py
+│   ├── operadores_asignacion.py
+│   └── operadores_comparacion.py
+├── 04_cadenas_de_texto/
+│   ├── cadenas_texto.py
+│   └── manipulacion_strings.py
+├── 05_estructuras_de_datos/
+│   ├── estructuras_datos.py
+│   ├── listas.py
+│   ├── tuplas.py
+│   ├── conjuntos.py
+│   └── diccionario.py
+├── 06_control_de_flujo/
+│   ├── control_flujo_if.py
+│   ├── control_flujo_match.py
+│   ├── bucleFor.py
+│   └── bucle_while.py
+├── 07_modularisacion_de_codigo/
+│   ├── funciones.py
+│   ├── lambda.py
+│   └── modulos/
+│       ├── main.py
+│       └── operaciones.py
+├── Manejo_de_Errores_y_Archivos/   # aún sin archivos
+└── README.md
+```
+
+## Contenido por tema
+
+| Carpeta | Conceptos | Archivos |
+|---|---|---|
+| `01_fundamentos/` | Sintaxis básica, variables, asignaciones múltiples y encadenadas, valor `None` | `sintaxis_basica.py`, `asignaciones_multiples.py`, `valor_none.py` |
+| `02_tipos_de_datos/` | Números y valores aleatorios con `random`; booleanos, `type()` e `isinstance()` | `numeros_y_aleatorios.py`, `booleanos.py` |
+| `03_operadores/` | Operadores aritméticos, de asignación y de comparación | `operadores_aritmeticos.py`, `operadores_asignacion.py`, `operadores_comparacion.py` |
+| `04_cadenas_de_texto/` | Creación y consulta de cadenas; manipulación de strings | `cadenas_texto.py`, `manipulacion_strings.py` |
+| `05_estructuras_de_datos/` | Listas, tuplas, conjuntos (`add`, `update`, `union`, `intersection`, `difference`) y diccionarios (`keys`, `values`, `get`, `update`) | `estructuras_datos.py`, `listas.py`, `tuplas.py`, `conjuntos.py`, `diccionario.py` |
+| `06_control_de_flujo/` | Condicionales `if` y `match`, bucles `for` y `while` con `break` | `control_flujo_if.py`, `control_flujo_match.py`, `bucleFor.py`, `bucle_while.py` |
+| `07_modularisacion_de_codigo/` | Funciones (`def`, parámetros por defecto, `return`), funciones `lambda` y módulos propios | `funciones.py`, `lambda.py`, `modulos/main.py`, `modulos/operaciones.py` |
+
+## Ruta de aprendizaje sugerida
+
+1. **Fundamentos** (`01_`): cómo se escribe y asigna en Python.
+2. **Tipos de datos** (`02_`): números, aleatoriedad y booleanos.
+3. **Operadores** (`03_`): operar y comparar valores.
+4. **Cadenas de texto** (`04_`): trabajar con el tipo más usado al leer/escribir datos.
+5. **Estructuras de datos** (`05_`): guardar colecciones de valores.
+6. **Control de flujo** (`06_`): decidir y repetir con `if`, `match`, `for` y `while`.
+7. **Modularización** (`07_`): reutilizar código con funciones, `lambda` y módulos.
+
+## Notas
+
+- Algunos fragmentos están comentados a propósito (por ejemplo, eliminar elementos de un diccionario en `diccionario.py` o las llamadas a `saludar()` en `funciones.py`): descoméntalos para probar el comportamiento.
+- Los conjuntos no admiten elementos duplicados: en `conjuntos.py`, `"mango"` aparece dos veces en la definición pero una sola en el resultado.
+- Al ejecutar `modulos/main.py` se genera una carpeta `__pycache__/` junto a `operaciones.py`; es un artefacto automático de Python y no forma parte de los ejemplos.
+- La carpeta `Manejo_de_Errores_y_Archivos/` está reservada para el próximo tema y todavía no contiene ejemplos.
