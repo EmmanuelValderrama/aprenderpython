@@ -27,3 +27,17 @@ tupla1 = (1,2,3)
 tupla2 = (3,4,5)
 tupla3 = tupla1 + tupla2
 print(tupla3)
+
+tupla = ("manzana", True, 1)
+print(tupla * 2)
+
+for item in tupla:
+    print(item)
+
+# como modificar una tupla
+print("----------------------------------")
+tuplasmd = ("python","javascript","go")
+listacomodin = list(tuplasmd)
+listacomodin.append("react js")
+tuplaamodificar = tuple(listacomodin)
+print(tuplaamodificar)
