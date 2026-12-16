@@ -28,6 +28,12 @@ Los archivos son independientes: puedes ejecutar uno solo, en cualquier orden. P
 python3 07_modularisacion_de_codigo/modulos/main.py
 ```
 
+El proyecto final es interactivo (pide por consola qué producto quieres), así que ejecútalo desde la raíz del proyecto:
+
+```bash
+python3 projecto_final/MaquinaDeCafe.py
+```
+
 ## Estructura del proyecto
 
 ```
@@ -68,6 +74,11 @@ python3 07_modularisacion_de_codigo/modulos/main.py
 │   └── manejo_De_archivos/
 │       ├── manejo_archivos.py
 │       └── archivo.txt
+├── projecto_final/
+│   ├── MaquinaDeCafe.py
+│   ├── maquinaDeCafePeroConIa.py
+│   ├── factura.txt
+│   └── que hay que hacer?.md
 └── README.md
 ```
 
@@ -83,6 +94,7 @@ python3 07_modularisacion_de_codigo/modulos/main.py
 | `06_control_de_flujo/` | Condicionales `if` y `match`, bucles `for` y `while` con `break` | `control_flujo_if.py`, `control_flujo_match.py`, `bucleFor.py`, `bucle_while.py` |
 | `07_modularisacion_de_codigo/` | Funciones (`def`, parámetros por defecto, `return`), funciones `lambda` y módulos propios | `funciones.py`, `lambda.py`, `modulos/main.py`, `modulos/operaciones.py` |
 | `Manejo_de_Errores_y_Archivos/` | Manejo de excepciones con `try`/`except`/`finally`; lectura y escritura de archivos con `open`, `with` y modos `r`/`w` | `try_exect.py`, `manejo_De_archivos/manejo_archivos.py` |
+| `projecto_final/` | Proyecto integrador: máquina de café con menú en diccionario, `input()`, cálculo de IVA y registro de pedidos en `factura.txt`; dos versiones (básica y con `pathlib.Path`) | `MaquinaDeCafe.py`, `maquinaDeCafePeroConIa.py`, `factura.txt`, `que hay que hacer?.md` |
 
 ## Ruta de aprendizaje sugerida
 
@@ -94,6 +106,7 @@ python3 07_modularisacion_de_codigo/modulos/main.py
 6. **Control de flujo** (`06_`): decidir y repetir con `if`, `match`, `for` y `while`.
 7. **Modularización** (`07_`): reutilizar código con funciones, `lambda` y módulos.
 8. **Errores y archivos** (`Manejo_de_Errores_y_Archivos/`): capturar excepciones y leer/escribir archivos.
+9. **Proyecto final** (`projecto_final/`): integrar todo lo anterior en una máquina de café que registra pedidos.
 
 ## Notas
 
@@ -101,3 +114,4 @@ python3 07_modularisacion_de_codigo/modulos/main.py
 - Los conjuntos no admiten elementos duplicados: en `conjuntos.py`, `"mango"` aparece dos veces en la definición pero una sola en el resultado.
 - Al ejecutar `modulos/main.py` se genera una carpeta `__pycache__/` junto a `operaciones.py`; es un artefacto automático de Python y no forma parte de los ejemplos.
 - `manejo_De_archivos/manejo_archivos.py` abre `archivo.txt` por ruta relativa, así que ejecútalo desde su propia carpeta: `python3 manejo_De_archivos/manejo_archivos.py` dentro de `Manejo_de_Errores_y_Archivos/`. El modo `"w"` sobrescribe el contenido del archivo en cada ejecución.
+- `projecto_final/MaquinaDeCafe.py` usa rutas relativas (`projecto_final/factura.txt`), así que ejecútalo desde la raíz del proyecto: `python3 projecto_final/MaquinaDeCafe.py`. `maquinaDeCafePeroConIa.py` resuelve la ruta con `pathlib.Path(__file__).parent`, por lo que funciona desde cualquier carpeta. Ambos abren `factura.txt` en modo `"a"`, así que cada pedido agrega una línea nueva sin borrar las anteriores.
