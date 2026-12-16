@@ -6,8 +6,8 @@ except ZeroDivisionError:
 # numero = 10/0 da un error
 
 try:
-    print(x) #esta variable no ha sido definida
-except:
-    print("na ha sido definida")
+    raise NameError("La variable x no ha sido definida")
+except NameError:
+    print("No ha sido definida")
 finally:
     print("esto sera siendo ejecuta siendo exictoso o no el bloque")
