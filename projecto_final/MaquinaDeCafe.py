@@ -1,5 +1,4 @@
 # primero vamos a dar el "menu"
-from pathlib import Path
 
 print("----------------menu------------------")
 # vamos a usar diccionarios para que cada elemento quede asociado a su precio
@@ -28,9 +27,11 @@ if aceptas == "si":
     print("se esta generando su factura")
 
     try:
-     with open(Path(__file__).parent / "factura.txt", "a", encoding="utf-8") as f:
+     with open("projecto_final/factura.txt", "a") as f:
          f.write("\n")
          f.write(f"El precio final más IVA es: {menu[quequieres] * 1.19} pesos\n")
+     with open("archivo.txt","r",encoding="utf-8") as f:
+         print(f.read())
     except FileNotFoundError:
         print("muchas gracias,hubo un error")
 
