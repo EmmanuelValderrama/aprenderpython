@@ -2,7 +2,7 @@
 #open(nombre, modo)
 
 #letura R
-#escritura Q
+#escritura a
 #crea un archivo nuevo x
 
      # f = open("archivo.txt","r")
