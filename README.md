@@ -63,7 +63,11 @@ python3 07_modularisacion_de_codigo/modulos/main.py
 │   └── modulos/
 │       ├── main.py
 │       └── operaciones.py
-├── Manejo_de_Errores_y_Archivos/   # aún sin archivos
+├── Manejo_de_Errores_y_Archivos/
+│   ├── try_exect.py
+│   └── manejo_De_archivos/
+│       ├── manejo_archivos.py
+│       └── archivo.txt
 └── README.md
 ```
 
@@ -78,6 +82,7 @@ python3 07_modularisacion_de_codigo/modulos/main.py
 | `05_estructuras_de_datos/` | Listas, tuplas, conjuntos (`add`, `update`, `union`, `intersection`, `difference`) y diccionarios (`keys`, `values`, `get`, `update`) | `estructuras_datos.py`, `listas.py`, `tuplas.py`, `conjuntos.py`, `diccionario.py` |
 | `06_control_de_flujo/` | Condicionales `if` y `match`, bucles `for` y `while` con `break` | `control_flujo_if.py`, `control_flujo_match.py`, `bucleFor.py`, `bucle_while.py` |
 | `07_modularisacion_de_codigo/` | Funciones (`def`, parámetros por defecto, `return`), funciones `lambda` y módulos propios | `funciones.py`, `lambda.py`, `modulos/main.py`, `modulos/operaciones.py` |
+| `Manejo_de_Errores_y_Archivos/` | Manejo de excepciones con `try`/`except`/`finally`; lectura y escritura de archivos con `open`, `with` y modos `r`/`w` | `try_exect.py`, `manejo_De_archivos/manejo_archivos.py` |
 
 ## Ruta de aprendizaje sugerida
 
@@ -88,10 +93,11 @@ python3 07_modularisacion_de_codigo/modulos/main.py
 5. **Estructuras de datos** (`05_`): guardar colecciones de valores.
 6. **Control de flujo** (`06_`): decidir y repetir con `if`, `match`, `for` y `while`.
 7. **Modularización** (`07_`): reutilizar código con funciones, `lambda` y módulos.
+8. **Errores y archivos** (`Manejo_de_Errores_y_Archivos/`): capturar excepciones y leer/escribir archivos.
 
 ## Notas
 
 - Algunos fragmentos están comentados a propósito (por ejemplo, eliminar elementos de un diccionario en `diccionario.py` o las llamadas a `saludar()` en `funciones.py`): descoméntalos para probar el comportamiento.
 - Los conjuntos no admiten elementos duplicados: en `conjuntos.py`, `"mango"` aparece dos veces en la definición pero una sola en el resultado.
 - Al ejecutar `modulos/main.py` se genera una carpeta `__pycache__/` junto a `operaciones.py`; es un artefacto automático de Python y no forma parte de los ejemplos.
-- La carpeta `Manejo_de_Errores_y_Archivos/` está reservada para el próximo tema y todavía no contiene ejemplos.
+- `manejo_De_archivos/manejo_archivos.py` abre `archivo.txt` por ruta relativa, así que ejecútalo desde su propia carpeta: `python3 manejo_De_archivos/manejo_archivos.py` dentro de `Manejo_de_Errores_y_Archivos/`. El modo `"w"` sobrescribe el contenido del archivo en cada ejecución.
