@@ -12,3 +12,11 @@ while i <= 10:
         break
     print(i)
     i += 1
+
+
+
+i = 1
+while i < 10:
+    print(i)
+    i += 1 #  i += 1 es una forma abreviada de decir i = i + 1
+    
