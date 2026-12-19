@@ -26,12 +26,12 @@ for fruta in listaFrutas:
     print(fruta)
 
 
-for fruta in listaFrutas:
-    if fruta == "naranja":  # Se omite la naranja y sigue con el resto de la lista.
-        continue
-    print(fruta)
-else:
-    print("No hay más frutas en la lista.")
+# for fruta in listaFrutas:
+#     if fruta == "naranja":  # Se omite la naranja y sigue con el resto de la lista.
+#         continue
+#     print(fruta)
+# else:
+#     print("No hay más frutas en la lista.")
 
 
 print("------------------------------------")
