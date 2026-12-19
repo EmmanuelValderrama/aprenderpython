@@ -5,7 +5,6 @@ for letra in palabra:
     print(letra)
 
 
-
 listaFrutas = ["manzana", "naranja", "kiwi"]
 adjetivos = ["rica", "saludable"]
 
@@ -21,17 +20,10 @@ for adjetivo in adjetivos:
         print(fruto, adjetivo)
 
 
-
-
-
-
 for fruta in listaFrutas:
     if fruta == "naranja":  # Se corta sin incluir la naranja.
         break
     print(fruta)
-
-
-
 
 
 for fruta in listaFrutas:
@@ -49,10 +41,8 @@ for i in range(10):
     print(i)
 
 
-
 for i in range(3, 5):
     print(i)
-
 
 
 # range(inicio, fin, paso) genera una secuencia: incluye 0, avanza de 2 en 2
