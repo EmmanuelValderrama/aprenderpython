@@ -64,6 +64,3 @@ print(extrac_fomts_articles(sample_articles))
 # print("------------------------------------------")
 # print(extrac_titles(sample_articles))
 # print(extracy_article_sumaries(sample_articles))
-
-
-
